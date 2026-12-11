@@ -1,0 +1,14 @@
+:root {
+  --ui-bg: rgba(13, 19, 17, .97);
+  --ui-panel: #151f1b;
+  --ui-panel-2: #1c2923;
+  --ui-border: rgba(125, 160, 140, .17);
+  --ui-text: #f2f7f4;
+  --ui-muted: #9aaba1;
+  --ui-accent: #39d98a;
+  --ui-accent-dark: #1d9c60;
+  --ui-danger: #ef6262;
+  --ui-warning: #e9b85b;
+  --ui-radius: 10px;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}

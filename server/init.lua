@@ -1,0 +1,2 @@
+-- O servidor não controla a NUI diretamente.
+-- Registre callbacks com exports['imagic_ui']:registerServerCallback(nome, fn).
